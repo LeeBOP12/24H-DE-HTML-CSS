@@ -1,0 +1,13 @@
+1.HTML : 
+-Hypertext Markup Lenguage / Lenguaje de marcado de hipertexto
+-Es Interpretado linea x linea
+-Ayuda a ARMAR LA ESTRUCTURA DE LA WEB (TAGS/ETIQUETAS) "<x>" por ejemplo <b> CONTENIDO (negrita) </b>
+-Tiene PROPIEDADES ya definidas por defecto
+
+2.CSS :
+-CASCADING STYLE SHEETS / Hojas de estilo en cascada
+-Modifica las PROPIEDADES que se veran sin importar el navegador
+-Tiene reglas de estilo  usnado SELECTORES y BLOQUE DE DECLARACION
+
+
+

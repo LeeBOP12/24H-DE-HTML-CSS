@@ -1,0 +1,20 @@
+¿CÓMO HACER QUE OTROS TAMBIÉN VEAN MI INFORMACIÓN?
+Publicando la información en internet a través de un servidor web.
+
+WWW (WORLD WIDE WEB)
+Es el conjunto de páginas web que existen en internet y que podemos ver usando un navegador.
+
+¿ENLACE?
+Es un texto, imagen o botón que al hacer clic nos lleva a otra página o información.
+
+¿SERVIDOR?
+Es una computadora que guarda páginas web y las envía cuando alguien las solicita.
+
+¿NAVEGADOR?
+Es el programa que usamos para entrar y ver páginas web en internet. Interpreta y muestra el código HTML, CSS y JavaScript.
+
+SOLICITUD - RESPUESTA
+Es la comunicación entre el navegador y el servidor. Ocurre cuando el usuario escribe una URL o hace clic en un enlace y el servidor envía la información solicitada.
+
+MDN WEB DOCS
+Es una documentación muy usada para aprender tecnologías web. Explica HTML, CSS, JavaScript, APIs del navegador y cómo funciona la web. M<uchos programadores la usan como referencia cuando desarrollan páginas web.

@@ -1,0 +1,17 @@
+EDITORES DE CÓDIGO
+Son programas que permiten escribir, editar y organizar código de programación de forma más fácil.
+
+CARACTERÍSTICAS IMPORTANTES
+- Colorean el código para entenderlo mejor (syntax highlighting).
+- Sugieren código automáticamente (autocompletado).
+- Detectan errores en el código.
+- Permiten trabajar con muchos lenguajes de programación.
+
+EJEMPLOS
+- Visual Studio Code
+- Sublime Text
+- Notepad++
+- IntelliJ IDEA
+
+IMPORTANCIA
+Facilitan el desarrollo de programas y páginas web, haciendo el código más ordenado y fácil de escribir.

@@ -1,0 +1,66 @@
+<!--
+FORMULARIOS EN HTML
+
+<form> : Contenedor para recopilar y enviar datos del usuario
+--------------------------------------------------------------
+<input> : Campo de entrada de datos.
+
+Tipos de input más usados (type):
+text        (ingresar texto corto)
+password    (ingresar contraseña, oculta los caracteres)
+email       (ingresar correo electrónico)
+number      (ingresar números)
+tel         (ingresar número de teléfono)
+url         (ingresar dirección web)
+
+date        (seleccionar fecha)
+time        (seleccionar hora)
+
+color       (selector de color)
+range       (barra deslizante para elegir un valor)
+file        (subir archivos)
+
+checkbox    (seleccionar varias opciones)
+radio       (seleccionar una sola opción)
+
+hidden      (campo oculto que no se muestra)
+reset       (restablece el formulario)
+submit      (envía el formulario)
+button      (botón normal)
+
+ATRIBUTOS:
+name (nombre del dato enviado, unico, salvo en checkbox y radio)
+id (identificador del elemento)
+value (valor inicial)
+
+placeholder (texto de ayuda)
+required (campo obligatorio)
+
+readonly (solo lectura)
+disabled (campo deshabilitado)
+
+maxlength (máximo de caracteres)
+min / max (valor mínimo o máximo)
+checked (seleccionado por defecto)
+
+autofocus (cursor automático en el campo)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>FORMULARIOS</title>
+</head>
+<body>
+    <form>
+        <input type="text" name="usuario" placeholder="USUARIO">
+        <input type="password" name="password" placeholder="CONTRASEÑA">
+        <input type="email" name="email" placeholder="CORREO">
+        <input type="checkbox">
+        <input type="radio">
+        <input type="radio">
+        <input type="file">
+        <input type="date">
+        <input type="submit">
+    </form>
+</body>
+</html>
