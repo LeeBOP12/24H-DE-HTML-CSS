@@ -1,0 +1,30 @@
+/*
+Forma de dar estilos es:
+
+#id, .clase o etiqueta {
+    propiedad: valor;   
+
+    NOTA : Podemos reutilizar propiedades y asi solo agregar mas propiedades a un mismo selector, sin necesidad de crear otro selector.
+
+}
+
+*/
+#titulo_p {
+    color: blue;
+}
+
+.par {
+    color: green;
+}
+
+.impar {
+    color: red;
+}
+
+.negrita {
+    font-weight: bolder;
+}
+
+h2 {
+    color: blueviolet;
+}

@@ -1,0 +1,12 @@
+/*
+Forma de dar estilos es:
+
+#id, .clase o etiqueta {
+    propiedad: valor;   
+}
+
+*/
+
+p {
+    color: red;
+}

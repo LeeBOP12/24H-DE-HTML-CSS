@@ -1,0 +1,26 @@
+/*
+PASOS PARA USAR TIPOGRAFIA EXTERNA:
+*LINK EN EL HEAD : En caso la tipografia tenga "+" reemplazarlos por espacios en el CSS
+
+*/
+
+p {
+    color: red;
+    font-family: LeesMC;
+    font-style: normal;
+    font-weight: 700;
+    text-align: justify;
+    line-height: 1.6;
+    
+}
+
+h1 {
+    text-align: center;
+    letter-spacing: 10px;
+}
+
+span {
+    text-decoration: line-through;
+    color: black;
+    text-transform: capitalize;
+}

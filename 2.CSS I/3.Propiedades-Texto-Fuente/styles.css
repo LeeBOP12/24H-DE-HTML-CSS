@@ -1,0 +1,36 @@
+/*
+PROPIEDAES DE TEXTO Y FUENTE
+
+    *color : Color del texto o del elemento.
+    *font-family : Tipo de letra se escribe sin comillas o con comillas en caso de que el nombre tenga espacios.
+    *font-size : tamaño del texto, se puede escribir en px, em, rem, %, etc.
+    *font-weight : Grosor del texto como normal, bold, bolder, lighter o valores numericos del 100 al 900
+    *font-style : Estilo del texto inclinado, italic o oblique.
+    *text-align : Alineacion del texto left (izquierda), right (derecha), center (centrado) o justify (justificado, alinea ambos lados).
+    *text-decoraction : Subrayado, tachado, sobrelineado o ninguno. Se escribe como underline, line-through, overline o none.
+    *line-height : Altura entre lineas
+    *letter-spacing : Espacio entre letras
+    *text-transform : transforma el texto a mayusculas, minusculas o capitalizado. Se escribe como uppercase, lowercase o capitalize.
+*/
+
+
+p {
+    color: red;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-style: normal;
+    text-align: justify;
+    line-height: 1.6;
+    
+}
+
+h1 {
+    text-align: center;
+    letter-spacing: 10px;
+}
+
+span {
+    text-decoration: line-through;
+    color: black;
+    text-transform: capitalize;
+}

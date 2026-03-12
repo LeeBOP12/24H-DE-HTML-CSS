@@ -1,0 +1,12 @@
+/*
+@font-face : Permite crear fuentes aparte de font-family y src se debe poner el formato los cuales son:
+ *truetype : .ttf
+ *opentype : .otf
+ *woff : .woff
+
+*/
+
+@font-face {
+    font-family: "LeesMC";
+    src: url(../../TIPOGRAFIAS/Bitcount_Prop_Single_Minecraft/static/BitcountPropSingle-Regular.ttf) format("truetype");
+}
